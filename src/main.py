@@ -30,7 +30,9 @@ def option_list():
     print("\nID | Nombre | Cantidad | Precio | Creado")
     print("-" * 60)
     for r in rows:
-        print(f"{r[0]} | {r[1]} | {r[2]} | {r[3]} | {r[4]}")
+        print(
+            f"{r['id']} | {r['name']} | {r['quantity']} | {r['price']} | {r['created_at']}"
+        )
 
 
 def main():

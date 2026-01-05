@@ -1,7 +1,7 @@
 from db import get_conn
 
 
-def create_product(name: str, quantity: int, price: float) -> tuple:
+def create_product(name: str, quantity: int, price: float) -> dict:
     conn = get_conn()
     try:
         with conn.cursor() as cur:
@@ -23,7 +23,7 @@ def create_product(name: str, quantity: int, price: float) -> tuple:
         conn.close()
 
 
-def list_products() -> list[tuple]:
+def list_products() -> list[dict]:
     conn = get_conn()
     try:
         with conn.cursor() as cur:
