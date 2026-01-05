@@ -25,13 +25,12 @@ def option_add():
 def option_list():
     rows = list_products()
     if not rows:
-        print("📭 No hay productos aún.")
+        print(" No hay productos aún.")
         return
     print("\nID | Nombre | Cantidad | Precio | Creado")
     print("-" * 60)
     for r in rows:
-        print(
-            f"{r['id']} | {r['name']} | {r['quantity']} | {r['price']} | {r['created_at']}")
+        print(f"{r[0]} | {r[1]} | {r[2]} | {r[3]} | {r[4]}")
 
 
 def main():

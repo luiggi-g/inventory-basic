@@ -35,5 +35,6 @@ def list_products() -> list[tuple]:
                 """
             )
             return cur.fetchall()
+
     finally:
         conn.close()
